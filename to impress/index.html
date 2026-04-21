@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    margin-top: 80px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ff4e8a;
+}
+
+p {
+    font-size: 1.3rem;
+    margin: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4e8a;
+    color: white;
+    cursor: pointer;
+}
+
+#message {
+    display: none;
+    margin-top: 30px;
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Hey 😊</h1>
+
+<p>
+I just wanted to show you something special...
+</p>
+
+<button onclick="playSong()">Play Your Song 🎵</button>
+
+<br><br>
+
+<audio id="song" src="C:\Users\annap\Desktop\to impress\anil.mp3"></audio>
+
+<button onclick="showMessage()">Click Here ✨</button>
+
+<div id="message">
+    <p>
+        Out of all the songs in the world...<br><br>
+
+        This one feels different 💖<br><br>
+
+        Not because of the music...<br>
+        But because it's sung by YOU 😊<br><br>
+
+        Your voice has something special...<br>
+        It's calming, beautiful, and honestly makes me smile every time 🎶<br><br>
+
+        I just wanted you to know that 💫
+    </p>
+</div>
+
+</div>
+
+<script>
+function playSong() {
+    document.getElementById("song").play();
+}
+
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
